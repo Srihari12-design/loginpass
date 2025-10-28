@@ -1,0 +1,11 @@
+/home/sukanth/java/backend/src/main/java/com/example/app/security/UserDetailsServiceImpl.java
+/home/sukanth/java/backend/src/main/java/com/example/app/security/JwtTokenUtil.java
+/home/sukanth/java/backend/src/main/java/com/example/app/controller/AuthController.java
+/home/sukanth/java/backend/src/main/java/com/example/app/security/JwtRequestFilter.java
+/home/sukanth/java/backend/src/main/java/com/example/app/dto/JwtRequest.java
+/home/sukanth/java/backend/src/main/java/com/example/app/repository/UserRepository.java
+/home/sukanth/java/backend/src/main/java/com/example/app/security/JwtAuthenticationEntryPoint.java
+/home/sukanth/java/backend/src/main/java/com/example/app/config/SecurityConfig.java
+/home/sukanth/java/backend/src/main/java/com/example/app/dto/JwtResponse.java
+/home/sukanth/java/backend/src/main/java/com/example/app/App.java
+/home/sukanth/java/backend/src/main/java/com/example/app/model/User.java
