@@ -1,13 +1,13 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import AuthService from '../services/authService';
-import './Login.css'; // We will create this for basic styling
+import './Login.css'; // This file now contains your Material 3 styles
 
 const Login = () => {
-  const [username, setUsername] = 'useState'('');
-  const [password, setPassword] = 'useState'('');
-  const [loading, setLoading] = 'useState'(false);
-  const [message, setMessage] = 'useState'('');
+  const [username, setUsername] = useState('');
+  const [password, setPassword] = useState('');
+  const [loading, setLoading] = useState(false);
+  const [message, setMessage] = useState('');
   const navigate = useNavigate();
 
   const handleLogin = (e) => {
@@ -21,13 +21,6 @@ const Login = () => {
         window.location.reload(); // Reload to update app state
       },
       (error) => {
-        const resMessage =
-          (error.response &&
-            error.response.data &&
-            error.response.data.message) ||
-          error.message ||
-          error.toString();
-
         setLoading(false);
         setMessage('Login Failed: Invalid credentials');
       }
@@ -39,34 +32,45 @@ const Login = () => {
       <div className="card">
         <h2>Login</h2>
         <form onSubmit={handleLogin}>
+          {/* --- USERNAME INPUT --- */}
           <div className="form-group">
-            <label htmlFor="username">Username</label>
             <input
               type="text"
               className="form-control"
               name="username"
+              id="username"
               value={username}
               onChange={(e) => setUsername(e.target.value)}
               required
+              placeholder=" " 
             />
+            <label htmlFor="username">Username</label>
           </div>
+
+          {/* --- PASSWORD INPUT --- */}
           <div className="form-group">
-            <label htmlFor="password">Password</label>
             <input
               type="password"
               className="form-control"
               name="password"
+              id="password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               required
+              placeholder=" "
             />
+            <label htmlFor="password">Password</label>
           </div>
+
+          {/* --- SUBMIT BUTTON --- */}
           <div className="form-group">
             <button className="btn-primary" disabled={loading}>
               {loading && <span className="spinner"></span>}
               <span>Login</span>
             </button>
           </div>
+
+          {/* --- ERROR MESSAGE --- */}
           {message && (
             <div className="form-group">
               <div className="alert-danger" role="alert">

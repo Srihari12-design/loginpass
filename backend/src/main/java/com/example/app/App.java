@@ -7,7 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class App {
 
     public static void main(String[] args) {
-        // This line starts the entire Spring Boot application
+        // Make sure ONLY this line is inside the main method
         SpringApplication.run(App.class, args);
     }
 
